@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Good Girl-inspired hair perfume mist recipe, 30g at 5 percent fragrance,
 with grams, maceration, curing and patch-test safety.
-Stdlib only; writes /output/entry.txt."""
+Python standard library only; writes /output/entry.txt."""
 import os
 
 TEXT = """Good Girl-inspired hair perfume mist (not an exact dupe), 30g at 5% fragrance.
